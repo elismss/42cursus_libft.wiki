@@ -32,7 +32,7 @@ A variavel _NAME_ , que tem como _CONTEÚDO_  o nome do arquivo compilado
 > Objects >>> Depois disso, usa-los para construir meus _OBJECTS_.  
 Pegando meu arquivos com extensão .c do `$(SRC)` e compila-los para os com extensão .o  
 `OBJS = ft_bzero.o ft_strlen.o ft_strcpy.o ft_strncpy.o ft_strcmp.o\ `...   
-`OBJ = ./*.o`  
+`OBJS = ./*.o`  
 
 
 
