@@ -76,4 +76,7 @@ Para criar o libft.a, com os arquivos da OBJS, é dada a _instrução_ :
 4. Para remover arquivos .c e .o. E repetir a execução   
 `re: fclean all`
 
-![image](https://user-images.githubusercontent.com/100980303/156905996-3f35139f-f924-454c-a884-3fae0e5368ef.png)
+![image](https://user-images.githubusercontent.com/100980303/156905996-3f35139f-f924-454c-a884-3fae0e5368ef.png)   
+
+
+
