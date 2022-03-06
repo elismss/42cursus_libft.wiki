@@ -7,6 +7,8 @@
 
   
 
+
+
 > Biblioteca C de funções padrão:   
 ![image](https://user-images.githubusercontent.com/100980303/156908305-80ae7aeb-96a5-4671-99f0-11fc30d91e98.png)
 
