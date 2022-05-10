@@ -13,10 +13,19 @@
 > Converte caracteres maiusculos em minusculo 
 
 * toupper
-> Converte caracteres minusculo em maiusculos 
+> Converte caracteres minusculos em maiusculos 
 
 * isascii
 > Verifica se o caracter passado é ASCII
 
 * isprint
 > Verifica se o caracter passado é printavel
+
+* strlen
+> Retorna o tamanho de uma string
+
+* memcpy
+> Copia n caracteres do src para dest
+
+* memcmp
+> Compara 
