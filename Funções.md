@@ -1,22 +1,22 @@
 # Funções da libft e para que usamos : 
 
-isalpha
+* isalpha
 > Verifica se o caracter passado é alfabetico
 
-isdigit
+*isdigit
 > Verifica se o caracter passado é numerico
 
-isalnum
+*isalnum
 > Verifica se o caracter passado é numerico ou alfabetico
 
-tolower
+*tolower
 > Converte caracteres maiusculos em minusculo 
 
-toupper
+*toupper
 > Converte caracteres minusculo em maiusculos 
 
-isascii
+*isascii
 > Verifica se o caracter passado é ASCII
 
-isprint
+*isprint
 > Verifica se o caracter passado é printavel
